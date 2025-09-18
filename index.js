@@ -19,7 +19,7 @@ const connection = mysql.createConnection({
   host: 'localhost',
   user: 'root',
   database: 'delta_app',
-  password:'bcapawan91'
+  password:'pass-of-sql'
 });
 
 let getRandomUser=() =>
